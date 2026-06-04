@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferencia Internacional 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    form{
+    margin-top: 140px;
+    width: 90%;
+    /* padding: 10px 20px 10px 20px; */
+    color: #7b670e;
+    text-align: center;
+    font-size: 20px;
+  
+    }
+</style>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="logo"><img src="../proyecto/conferencia.png" alt="Logo conferencia"
+                    style="left: auto;"></a>
+            <h1><strong>T</strong><I>ekabrane</I><strong>T</strong></h1>
+            <ul>
+                <li><a href="index.html">inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="contenido.html">contenido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <form>
+        <fieldset>
+            <legend>DATOS PERSONALES</legend>
+            <label><strong>Nombre:</strong></label>
+            <input id="name" type="text" required minlength="3" name="nombre"
+                placeholder="Ingresa el nombre"><!--input tipo texto nombre y apellidos-->
+            <label><strong>Apellidos:</strong></label>
+            <input id="apellidos" type="text" required minlength="3" name="apellidos"
+                placeholder="Ingresa los apellidos">
+            <br><br><label><strong>Email:</strong></label>
+            <input id="email" type="email" required name="email" placeholder="Ingrese al Email">
+            <label><strong>Contraseña:</strong></label>
+            <input id="pass" type="password" required minlength="6" id="password" name="password"
+                placeholder="minimo 6 caracteres"><!--minimo 6 careacteres-->
+            <label><strong>Fecha de naciomiento:</strong></label>
+            <input type="date" required name="" id=""><!--fecha de nacimento-->
+        </fieldset><br>
+
+        <fieldset>
+            <legend>INFORMACION DE CONTACTO</legend>
+            <label><strong>Telefono:</strong></label>
+            <input type="tel" required minlength="9" name="tel" placeholder="Ingresa tu telefono">
+            <br><br><label><strong>Direción:</strong></label>
+            <input type="text" required name="direccion" placeholder="Ingresa tu direción">
+        </fieldset><br>
+
+        <fieldset>
+            <legend>PREFERENCIAS DEL EVENTO</legend>
+            <label><strong>Pais:</strong></label>
+            <input list="pais" required title="Ingresa el pais">
+            <datalist id="pais">
+                <option>España</option>
+                <option>Francia</option>
+                <option>Portugal</option>
+                <option>Alemania</option>
+                <option>Italia</option>
+                <option>Inglaterra</option>
+            </datalist>
+            <br><br><label><strong>Talleres:</strong></label>
+            <input type="checkbox">Diseño web.
+            <input type="checkbox">Inteligenca Artificial.
+            <input type="checkbox">Desarollo web.
+            <input type="checkbox">Ciberseguridad.
+            <br><br><label><strong>Sesión:</strong></label><br>
+            <input type="radio" required id="matutina" name="sesion" value="matutina">
+            <label for="matutina">Matutina</label><br>
+            <input type="radio" required id="vespertina" name="sesion" value="vespertina">
+            <label for="vespertina">Vespertina</label>
+        </fieldset><br>
+
+        <fieldset>
+            <legend>SUBIR ARCHIVO:</legend>
+            <label><strong>Eniviar CV:</strong></label>
+            <input type="file">
+        </fieldset><br>
+
+        <fieldset>
+            <legend>Comentarios adicionales:</legend>
+            <textarea maxlength="200" name="mensaje" title="Ingresa un comentario"
+                placeholder="Escribe un comentario"></textarea>
+        </fieldset><br>
+
+        <fieldset>
+            <legend>INFORMACION DE PAGO:</legend>
+            <label for="creditCard"><strong>Número de Tarjeta de Crédito:</strong></label>
+            <input type="text" required minlength="16" maxlength="16" id="creditCard" name="creditCard"
+                pattern="[0-9]{16}" title="minimo 16 dígitos" required>
+            <input type="month" required name="mes" title="Fecha de expiración">
+        </fieldset>
+
+        <fieldset><br><br>
+            <button type="submit" required value="enviar"><strong>ENVIAR</strong></button>
+            <button type="reset" value="reiniciar"><STRong>REINICIAR</STRong></button>
+        </fieldset>
+    </form>
+
+    <footer>
+        <div class="footer">
+            <p><a href="2025 conferencia">© 2025 Conferencia Internacional</a></p>
+            <p>Derechos de autor reservados:</p>
+            <p>Marcos Sandín Fernandez</p>
+            <ul>
+                <li class="info">Email<a href="info@conferencia.com">info@conferencia.com</a></li>
+                <li class="info">Telefono:<a href="tel:+123456789">123 456 789</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
