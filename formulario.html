@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Integrado de Contacto y Registro</title>
+</head>
+
+<body id="arriba">
+
+    <header>
+        <h1>Portal del Evento</h1>
+        <!-- Menú de navegación usando ul y li -->
+        <nav>
+            <ul>
+                <li><a href="#datos_basicos">Datos básicos del evento</a></li>
+                <li><a href="#preferencias">Preferencias del evento</a></li>
+                <li><a href="#sesion">En qué sesión quieres participar</a></li>
+                <li><a href="#curriculum">Subir tu currículum</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contacto">
+            <h2>Formulario de Inscripción y Contacto</h2>
+
+            <form action="#" method="post">
+
+                <!-- 1. DATOS BÁSICOS DEL EVENTO -->
+                <fieldset id="datos_basicos">
+                    <legend>Datos básicos del evento</legend>
+                    <ul>
+                        <li>
+                            <label for="nombre_usuario">Nombre completo:</label>
+                            <input type="text" id="nombre_usuario" name="nombre" required placeholder="Ej: Marcos Sandín">
+                        </li>
+                        <li>
+                            <label for="email_usuario">Correo electrónico:</label>
+                            <input type="email" id="email_usuario" name="email" required placeholder="ejemplo@d.com">
+                        </li>
+                        <li>
+                            <label for="mensaje_usuario">Mensaje:</label>
+                            <textarea id="mensaje_usuario" name="mensaje" maxlength="250" rows="4" required placeholder="Escribe aquí tu mensaje maximi 250 palabras." oninput="actualizarContador()"></textarea>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- 2. PREFERENCIAS DEL EVENTO -->
+                <fieldset id="preferencias">
+                    <legend>Preferencias del evento</legend>
+                    <ul>
+                        <li>
+                            <label for="asunto">Asunto de interés:</label>
+                            <input type="text" id="asunto" name="asunto" placeholder="Ej: Desarrollo Web">
+                        </li>
+                        <li>
+                            <label for="fecha_evento">Fecha de asistencia preferida:</label>
+                            <input type="date" id="fecha_evento" name="fecha_evento">
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- 3. EN QUÉ SESIÓN QUIERES PARTICIPAR (con radios en lista) -->
+                <fieldset id="sesion">
+                    <legend>En qué sesión quieres participar</legend>
+                    <ul>
+                        <li>
+                            <input type="radio" id="sesion_manana" name="sesion" value="manana">
+                            <label for="sesion_manana">Sesión de mañana.</label>
+                        </li>
+                        <li>
+                            <input type="radio" id="sesion_tarde" name="sesion" value="tarde">
+                            <label for="sesion_tarde">Sesión de tarde.</label>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- 4. SUBIR TU CURRÍCULUM -->
+                <fieldset id="curriculum">
+                    <legend>Subir tu currículum</legend>
+                    <ul>
+                        <li>
+                            <label for="archivo_cv">Selecciona tu archivo:</label>
+                            <input type="file" id="archivo_cv" name="archivo_cv" accept=".pdf,.docx">
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- Botones del formulario dentro de una lista -->
+                <ul>
+                    <li>
+                        <button type="submit">Enviar Formulario</button>
+                        <button type="reset">Borrar Todo</button>
+                    </li>
+                </ul>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal del Evento - Marcos Sandín Fernández</p>
+        <p>  <a href="#arriba">VOLVER ARRIBA</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
