@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulario Integrado de Contacto y Registro</title>
+    <!-- Enlace a CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body id="arriba">
@@ -23,7 +25,7 @@
     </header>
 
     <main>
-        <section id="contacto">
+            <section id="contacto" class="seccion">
             <h2>Formulario de Inscripción y Contacto</h2>
 
             <form action="#" method="post">
@@ -34,7 +36,8 @@
                     <ul>
                         <li>
                             <label for="nombre_usuario">Nombre completo:</label>
-                            <input type="text" id="nombre_usuario" name="nombre" required placeholder="Ej: Marcos Sandín">
+                            <input type="text" id="nombre_usuario" name="nombre" required
+                                placeholder="Ej: Marcos Sandín">
                         </li>
                         <li>
                             <label for="email_usuario">Correo electrónico:</label>
@@ -42,7 +45,9 @@
                         </li>
                         <li>
                             <label for="mensaje_usuario">Mensaje:</label>
-                            <textarea id="mensaje_usuario" name="mensaje" maxlength="250" rows="4" required placeholder="Escribe aquí tu mensaje maximi 250 palabras." oninput="actualizarContador()"></textarea>
+                            <textarea id="mensaje_usuario" name="mensaje" maxlength="250" rows="4" required
+                                placeholder="Escribe aquí tu mensaje maximi 250 palabras."
+                                oninput="actualizarContador()"></textarea>
                         </li>
                     </ul>
                 </fieldset>
@@ -102,7 +107,7 @@
 
     <footer>
         <p>&copy; 2026 Portal del Evento - Marcos Sandín Fernández</p>
-        <p>  <a href="#arriba">VOLVER ARRIBA</a>
+        <p> <a href="#arriba">VOLVER ARRIBA</a>
         </p>
     </footer>
 
