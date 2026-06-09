@@ -1,56 +1,115 @@
-/*  cambia el color de los párrafos "P" */
-p {
-    color: #2c3e50;         
-    font-size: 2.0rem;
-}
-
-/* 2. Clase para destacar una sección (fondo + padding) */
-.seccion {
-    background-color: #f0f8ff;    /* Color de fondo */
-    padding: 25px; /* margen del enunciado con el borde de arriba*/
-    border-left: 6px solid #3498db;
-    margin: 20px 0; /* margen entre el vorde y cuadro del medio*/
-    border-radius: 8px;
-}
-
-/* 3. Tipografía general del documento */
+/* Estilo general de la página */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: #333;
-    padding: 20px;
+    background-color: blanchedalmond;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: rgb(24, 22, 22);
+    padding: 20px; /* Deja espacio interior entre el borde de la ventana y el contenido */
+}
+/* Títulos */
+h1 {
+    font-weight: bold;  /* Pone el texto en negrita */
+    font-size:100px;/* Tamaño grande para el título principal */
+    text-align: center; /* Centra el texto horizontalmente */
 }
 
-/* Mejoras básicas de legibilidad */
-h1 {
-    font-weight: bold;
-    font-size: 2.5rem;
-     text-align: center;
-}
 h2 {
     font-size: 1.8rem;
     text-align: center;
 }
 
-/* Estilo para los fieldsets */
-fieldset {
-    margin-bottom: 25px;
-    border-radius: 8px;
+/* Párrafos */
+p {
+    color: black;/* Color negro para los p */
+    font-size: 1.2rem;
 }
 
-/* Estilo para los botones */
-button {
-    padding: 10px 20px;
-    margin-right: 10px;
-    cursor: pointer;
-    border: none;
+/* Header */
+header {
+    margin-bottom: 60px;/* Separa el header  del main */
+}
+
+/* Menú horizontal */
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    margin: 20px 0; /* Añade espacio arriba y abajo del menú */
+    display: flex; /* Coloca los elementos de la lista en fila, no uno debajo de otro */
+    justify-content: center;/* Centra horizontalmente los elementos del menú */
+    gap: 50px; /* Deja separación entre una opción del menú y otra */
+}
+nav a {
+    text-decoration: none;/* Quita el subrayado del menu */
+    color: blue;
+}
+/* Sección principal */
+.seccion {
+    background-color: #f0f8ff;
+    max-width: 900px;/* Limita el ancho máximo para que el contenido no se vea demasiado ancho */
+    width: 100%;/* Hace que ocupe todo el ancho disponible hasta llegar al máximo de 900px */
+    margin: 30px auto;/* 30px arriba y abajo. auto a izquierda y derecha centra la caja horizontalmente */
+    padding: 25px;/* Espacio interior entre el contenido y el borde de la caja */
+    border: 2px solid blue;/* Borde azul visible alrededor de toda la sección */
+    border-left-width: 8px;/* Hace que el borde izquierdo sea más grueso para destacarlo */
+    border-radius: 10px;/* Redondea las esquinas */
+}
+
+/* Fieldsets */
+fieldset {
+    margin-bottom: 25px; /* Separa un fieldset de otro */
+    border: 2px solid #cccccc;/* Añade un borde gris claro */
+    border-radius: 8px;
+    padding: 30px;/* Da espacio interior para que el contenido no toque el borde */
+    background-color: #ffffff;
+}
+
+/* Quitar puntos de listas del formulario */
+form ul {
+    list-style: none;/* Quita los puntos de las listas dentro del formulario */
+}
+
+form li {
+    margin-bottom: 15px;
+}
+
+/* Etiquetas */
+label {
+    font-weight: bold;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
     border-radius: 5px;
-    background-color: #3498db;
-    color: white;
     font-size: 1rem;
 }
-
+/* textarea*/
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+/* Botones */
+button {
+    padding: 10px 20px;
+    margin-right: 10px;  /* Separa un botón del siguiente */
+    border: none; /* Quita el borde por defecto */
+    border-radius: 5px;
+    background-color:blue;
+    color: black;
+    font-size: 1rem;
+}
 button[type="reset"] {
-    background-color: #e74c3c;
+    background-color: red;/* Solo cambia el color del botón de borrar todo */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;  /* Separa el footer del contenido de arriba */
 }
