@@ -1,115 +1,184 @@
-/* Estilo general de la página */
+/* Estilo general de toda la página */
 body {
-    background-color: blanchedalmond;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 1.5rem;
-    color: rgb(24, 22, 22);
-    padding: 20px; /* Deja espacio interior entre el borde de la ventana y el contenido */
-}
-/* Títulos */
-h1 {
-    font-weight: bold;  /* Pone el texto en negrita */
-    font-size:100px;/* Tamaño grande para el título principal */
-    text-align: center; /* Centra el texto horizontalmente */
+    background-color: #f7efe3; 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 1.1rem;
+    line-height: 1.5; /* Espacio entre líneas para que se lea mejor */
+    color: #1f1f1f; /* Color general del texto */
+    padding: 20px; /* Espacio interior entre el borde de la ventana y el contenido */
 }
 
+/* Título principal */
+h1 {
+    font-weight: bold; /* Texto en negrita */
+    font-size: 3rem; /* Tamaño grande para destacar el título */
+    text-align: center; /* Centra el texto */
+    line-height: 1.2; /* Ajusta la altura entre líneas */
+}
+
+/* Subtítulos */
 h2 {
-    font-size: 1.8rem;
-    text-align: center;
+    font-size: 1.8rem; /* Tamaño menor que el h1 */
+    text-align: center; /* Centra el subtítulo */
 }
 
 /* Párrafos */
 p {
-    color: black;/* Color negro para los p */
-    font-size: 1.2rem;
+    color: #111111; /* Color oscuro para buena lectura */
+    font-size: 1.1rem; /* Tamaño de texto normal */
 }
 
-/* Header */
+/* Cabecera */
 header {
-    margin-bottom: 60px;/* Separa el header  del main */
+    margin-bottom: 40px; /* Separa la cabecera del contenido principal */
 }
 
-/* Menú horizontal */
+/* Lista del menú de navegación */
 nav ul {
     list-style: none; /* Quita los puntos de la lista */
-    margin: 20px 0; /* Añade espacio arriba y abajo del menú */
-    display: flex; /* Coloca los elementos de la lista en fila, no uno debajo de otro */
-    justify-content: center;/* Centra horizontalmente los elementos del menú */
-    gap: 50px; /* Deja separación entre una opción del menú y otra */
+    margin: 20px 0; /* Espacio arriba y abajo del menú */
+    padding: 0; /* Quita el espacio interior por defecto de la lista */
+    display: flex; /* Coloca los elementos en flex */
+    flex-direction: row; /* Los pone en horizontal */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Alinea los elementos en el eje secundario */
+    gap: 20px; /* Deja separación entre enlaces */
+    flex-wrap: wrap; /* Permite salto de línea si no caben */
 }
+
+/* Enlaces del menú */
 nav a {
-    text-decoration: none;/* Quita el subrayado del menu */
-    color: blue;
+    display: inline-block; /* Permite aplicar padding correctamente */
+    text-decoration: underline; /* Subraya los enlaces */
+    color: #0b3ea8; /* Color azul oscuro */
+    padding: 10px 14px; /* Aumenta el área clicable */
+    border-radius: 6px; /* Redondea las esquinas */
 }
-/* Sección principal */
+
+/* Efecto al pasar el ratón o navegar con teclado */
+nav a:hover, nav a:focus {
+    background-color: #dbeafe; /* Fondo azul muy claro */
+    outline: 3px solid #ffbf47; /* Contorno visible para accesibilidad */
+    outline-offset: 2px; /* Separa el contorno del elemento */
+}
+
+/* Caja principal donde está el formulario */
 .seccion {
-    background-color: #f0f8ff;
-    max-width: 900px;/* Limita el ancho máximo para que el contenido no se vea demasiado ancho */
-    width: 100%;/* Hace que ocupe todo el ancho disponible hasta llegar al máximo de 900px */
-    margin: 30px auto;/* 30px arriba y abajo. auto a izquierda y derecha centra la caja horizontalmente */
-    padding: 25px;/* Espacio interior entre el contenido y el borde de la caja */
-    border: 2px solid blue;/* Borde azul visible alrededor de toda la sección */
-    border-left-width: 8px;/* Hace que el borde izquierdo sea más grueso para destacarlo */
-    border-radius: 10px;/* Redondea las esquinas */
+    background-color: #ffffff; /* Fondo blanco */
+    max-width: 900px; /* Ancho máximo de la sección */
+    width: 100%; /* Ocupa todo el ancho disponible hasta ese máximo */
+    margin: 30px auto; /* Centra la caja horizontalmente */
+    padding: 25px; /* Espacio interior */
+    border: 2px solid #1d4ed8; /* Borde azul */
+    border-left-width: 8px; /* Hace el borde izquierdo más grueso */
+    border-radius: 10px; /* Redondea las esquinas */
+    box-sizing: border-box; /* Incluye borde y padding dentro del ancho total */
 }
 
-/* Fieldsets */
+/* Agrupaciones del formulario */
 fieldset {
-    margin-bottom: 25px; /* Separa un fieldset de otro */
-    border: 2px solid #cccccc;/* Añade un borde gris claro */
-    border-radius: 8px;
-    padding: 30px;/* Da espacio interior para que el contenido no toque el borde */
-    background-color: #ffffff;
+    margin-bottom: 25px; /* Separa un bloque de otro */
+    border: 2px solid #bdbdbd; /* Borde gris claro */
+    border-radius: 8px; /* Esquinas redondeadas */
+    padding: 30px; /* Espacio interior */
+    background-color: #ffffff; /* Fondo blanco */
 }
 
-/* Quitar puntos de listas del formulario */
+/* Título pequeño de cada fieldset */
+legend {
+    font-weight: bold; /* Texto en negrita */
+    padding: 0 8px; /* Espacio lateral */
+}
+
+/* Lista del formulario */
 form ul {
-    list-style: none;/* Quita los puntos de las listas dentro del formulario */
+    list-style: none; /* Quita los puntos */
+    padding: 0; /* Quita el padding por defecto */
 }
 
+/* Cada elemento de la lista del formulario */
 form li {
-    margin-bottom: 15px;
+    margin-bottom: 15px; /* Separa cada campo del siguiente */
 }
 
-/* Etiquetas */
+/* Etiquetas de los campos */
 label {
-    font-weight: bold;
+    font-weight: bold; /* Destaca el texto de la etiqueta */
+    display: inline-block; /* Permite controlar mejor el espacio */
+    margin-bottom: 6px; /* Separa la etiqueta del input */
 }
 
-/* Inputs */
-input{
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border: 1px solid gray;
-    border-radius: 5px;
+/* Estilo general de los campos input */
+input {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    padding: 12px; /* Espacio interior */
+    margin-top: 5px; /* Separación respecto al elemento superior */
+    border: 2px solid #767676; /* Borde gris visible */
+    border-radius: 6px; 
     font-size: 1rem;
+    box-sizing: border-box; /* El padding no rompe el ancho */
+    background-color: #ffffff; 
+    color: #1f1f1f; 
 }
-/* textarea*/
+
+/* Excepción para radio y archivo, para que no ocupen todo el ancho */
+input[type="radio"], input[type="file"] {
+    width: auto; /* Solo ocupan su tamaño natural */
+    border: none; /* Sin borde */
+}
+
+/* Alinea el botón radio con su texto */
+#sesion li {
+    display: flex; /* Coloca input y label en la misma línea */
+    align-items: center; /* Los centra verticalmente */
+    gap: 10px; /* Espacio entre el botón y el texto */
+}
+
+/* Área de texto para mensajes */
 textarea {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border: 1px solid gray;
-    border-radius: 5px;
-    font-size: 1rem;
-}
-/* Botones */
-button {
-    padding: 10px 20px;
-    margin-right: 10px;  /* Separa un botón del siguiente */
-    border: none; /* Quita el borde por defecto */
-    border-radius: 5px;
-    background-color:blue;
-    color: black;
-    font-size: 1rem;
-}
-button[type="reset"] {
-    background-color: red;/* Solo cambia el color del botón de borrar todo */
+    width: 100%; /* Ocupa todo el ancho disponible */
+    padding: 12px; /* Espacio interior */
+    margin-top: 5px; /* Separación superior */
+    border: 2px solid #767676; 
+    border-radius: 6px; 
+    font-size: 1rem; 
+    box-sizing: border-box; /* Mantiene el ancho correcto */
+    background-color: #ffffff;
+    color: #1f1f1f; 
+    min-height: 120px; /* Altura mínima */
+    resize: vertical; /* Solo permite cambiar la altura */
 }
 
-/* Footer */
+/* Contorno visible cuando un enlace, botón o campo recibe el puntero */
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid #ffbf47; /* Borde amarillo para destacar el foco */
+    outline-offset: 2px; /* Lo separa del elemento */
+}
+
+/* Botones generales */
+button {
+    padding: 12px 20px; /* Espacio interior */
+    margin-right: 10px; /* Separación entre button */
+    border: none; /* Quita el borde por defecto */
+    border-radius: 6px; 
+    background-color: #0b5ed7; 
+    color: #ffffff; 
+    font-size: 1rem; 
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+/* Efecto al pasar el ratón o enfocar el botón */
+button:hover, button:focus {/* activa el boton cuando pasas por encima*/
+    filter: brightness(1.95); /* Lo oscurece un poco */
+}
+
+/* Botón de borrar */
+button[type="reset"] {
+    background-color: #b42318; 
+}
+
+/* Pie de página */
 footer {
-    text-align: center;
-    margin-top: 30px;  /* Separa el footer del contenido de arriba */
+    text-align: center; /* Centra el contenido */
+    margin-top: 30px; /* Separa el footer del contenido superior */
 }
