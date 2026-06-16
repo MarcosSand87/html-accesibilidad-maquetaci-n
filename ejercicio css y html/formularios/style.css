@@ -134,6 +134,14 @@ input[type="radio"], input[type="file"] {
     gap: 10px; /* Espacio entre el botón y el texto */
 }
 
+#sesion label {
+  margin: 0;           /* quita el margin-bottom del label general */
+}
+
+#sesion input[type="radio"] {
+  margin: 0;           /* quita margen por defecto del navegador */
+}
+
 /* Área de texto para mensajes */
 textarea {
     width: 100%; /* Ocupa todo el ancho disponible */
